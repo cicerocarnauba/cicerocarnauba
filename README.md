@@ -1,6 +1,6 @@
 # Olá 👋, eu sou o Cícero Higor! 👾
 
-<img src="https://github.com/higormcarnauba/higormcarnauba/blob/main/cerebro_conectar.png?raw=true" width="350px" align="right" alt="Cerebro Conectar">
+<img src="https://github.com/cicerocarnauba/cicerocarnauba/blob/main/cerebro_conectar.png?raw=true" width="350px" align="right" alt="Cerebro Conectar">
 
 ### 👨‍💻 Futuro Engenheiro de Software | 22 anos
 
@@ -9,7 +9,7 @@ Sou um estudante entusiasta de tecnologia, sempre buscando alinhar teoria e prá
 - 🎓 **Graduando em Engenharia de Software** pela Universidade Federal do Ceará (UFC).
 - 🧠 Apaixonado por **Lógica, Desenvolvimento, Dados e Documentação**.
 - 💻 Foco principal no desenvolvimento backend utilizando **Python** e **Java**.
-- 🌟 Confira meus materiais e resumos de disciplinas no repositório [Formação Acadêmica](https://github.com/higormcarnauba/formacao_eng_de_software).
+- 🌟 Confira meus materiais e resumos de disciplinas no repositório [Formação Acadêmica](https://github.com/cicerocarnauba/formacao_eng_de_software).
 
 <br/>
 
