@@ -2,7 +2,7 @@
 
 <img src="https://github.com/cicerocarnauba/cicerocarnauba/blob/main/cerebro_conectar.png?raw=true" width="350px" align="right" alt="Cerebro Conectar">
 
-### Futuro Engenheiro de Software | Full Stack • QA • Gestão de Projetos
+### Futuro Engenheiro de Software | Full Stack | QA | Gestão de Projetos
 
 Sou um estudante entusiasta de tecnologia, sempre buscando alinhar teoria e prática. Acredito que um bom código começa com uma excelente arquitetura e documentação.
 
