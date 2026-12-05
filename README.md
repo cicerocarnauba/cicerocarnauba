@@ -1,21 +1,21 @@
-# Olá 👋, eu sou o Cícero Higor! 👾
+# Olá, eu sou o Cícero Higor!
 
 <img src="https://github.com/cicerocarnauba/cicerocarnauba/blob/main/cerebro_conectar.png?raw=true" width="350px" align="right" alt="Cerebro Conectar">
 
-### 👨‍💻 Futuro Engenheiro de Software | Full Stack • QA • Gestão de Projetos
+### Futuro Engenheiro de Software | Full Stack • QA • Gestão de Projetos
 
 Sou um estudante entusiasta de tecnologia, sempre buscando alinhar teoria e prática. Acredito que um bom código começa com uma excelente arquitetura e documentação.
 
-- 🎓 **Graduando em Engenharia de Software** pela Universidade Federal do Ceará (UFC), campus Quixadá.
-- 🧩 Atuo como **desenvolvedor Full Stack**, e nos projetos da faculdade também em **QA** e na **gestão do projeto**.
-- 🏗️ Gosto de **arquitetura de software**: Arquitetura Hexagonal, modelo C4, camadas bem definidas e decisões documentadas.
-- 🤖 Explorando **IA aplicada** a problemas reais, com arquiteturas que reduzem o risco de alucinação.
-- 🌐 Veja meu portfólio: [cicerocarnauba.github.io/portfolio](https://cicerocarnauba.github.io/portfolio/)
-- 📚 Materiais e resumos de disciplinas em [Formação Acadêmica](https://github.com/cicerocarnauba/formacao_eng_de_software).
+- **Graduando em Engenharia de Software** pela Universidade Federal do Ceará (UFC), campus Quixadá.
+- Atuo como **desenvolvedor Full Stack**, e nos projetos da faculdade também em **QA** e na **gestão do projeto**.
+- Gosto de **arquitetura de software**: Arquitetura Hexagonal, modelo C4, camadas bem definidas e decisões documentadas.
+- Explorando **IA aplicada** a problemas reais, com arquiteturas que reduzem o risco de alucinação.
+- Veja meu portfólio: [cicerocarnauba.github.io/portfolio](https://cicerocarnauba.github.io/portfolio/)
+- Materiais e resumos de disciplinas em [Formação Acadêmica](https://github.com/cicerocarnauba/formacao_eng_de_software).
 
 <br/>
 
-### 🛠️ Minha Stack
+### Minha Stack
 <div style="display: inline-block;">
   <img align="center" alt="TypeScript" height="45" width="55" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
   <img align="center" alt="JavaScript" height="45" width="55" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
@@ -34,7 +34,7 @@ Sou um estudante entusiasta de tecnologia, sempre buscando alinhar teoria e prá
 
 <br/>
 
-### 🚀 Projetos em destaque
+### Projetos em destaque
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
@@ -48,7 +48,7 @@ Sou um estudante entusiasta de tecnologia, sempre buscando alinhar teoria e prá
 
 <br/>
 
-### 📬 Como me encontrar
+### Como me encontrar
 [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-1781EB?style=for-the-badge&logo=linkedin&logoColor=fff&labelColor=1781EB)](https://www.linkedin.com/in/cícero-carnaúba-b673b41a1/)
 [![Whatsapp Badge](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5588988626355)
 [![Gmail Badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:higormc2015@gmail.com)
